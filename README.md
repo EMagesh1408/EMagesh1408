@@ -1,7 +1,11 @@
-<h1 align="center">Hi there, I'm Magesh Kumar E 👋</h1>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=2E9EF7&height=180&section=header&text=Magesh%20Kumar%20E&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Final%20Year%20BSc%20CS%20Student&descAlignY=58&descSize=18" />
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;Final+Year+BSc+Computer+Science+Student;Always+Learning+New+Tech;Open+to+Opportunities" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="400" alt="coding gif" />
 </p>
 
 <p align="center">
@@ -68,8 +72,18 @@
 
 ---
 
+### 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=EMagesh1408&theme=tokyonight&no-frame=true&row=1&column=7" />
+</p>
+
+---
+
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=EMagesh1408&label=Profile+Views&color=blueviolet&style=flat" alt="EMagesh1408" />
 </p>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=2E9EF7&height=100&section=footer" />
 
 <h3 align="center">Thanks for visiting my profile! ⭐ Feel free to connect with me.</h3>
