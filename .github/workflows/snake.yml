@@ -11,19 +11,30 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: snake-generation
+  cancel-in-progress: false
+
 jobs:
   generate:
     runs-on: ubuntu-latest
     timeout-minutes: 10
 
     steps:
-      - name: Generate snake SVGs
-        uses: Platane/snk/svg-only@v3
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
         with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+          node-version: 22
+
+      # Custom generator: the snake grows by one segment every time
+      # it eats a contribution dot (scripts/generate-snake.mjs).
+      - name: Generate growing snake SVGs
+        run: node scripts/generate-snake.mjs --user ${{ github.repository_owner }}
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Push SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v4

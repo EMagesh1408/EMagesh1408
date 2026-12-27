@@ -206,8 +206,16 @@ A gym management application designed to help gym members and administrators man
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EMagesh1408/EMagesh1408/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/EMagesh1408/EMagesh1408/output/github-contribution-grid-snake.svg" />
-    <img alt="Snake animation eating my GitHub contribution graph" src="https://raw.githubusercontent.com/EMagesh1408/EMagesh1408/output/github-contribution-grid-snake.svg" />
+    <img alt="Snake animation eating my GitHub contribution graph - the snake grows by one segment every time it eats a contribution dot" src="https://raw.githubusercontent.com/EMagesh1408/EMagesh1408/output/github-contribution-grid-snake.svg" />
   </picture>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FEMagesh1408%2FEMagesh1408%2Foutput%2Fsnake-stats.json" alt="Contribution dots eaten by the snake" />
+</p>
+
+<p align="center">
+  🐍 The snake starts <b>4 segments</b> long and <b>grows by one segment every time it eats a contribution dot</b> — the more dots on the graph, the longer it gets by the end of the run. It regenerates automatically every 12 hours, in light and dark mode.
 </p>
 
 ---
