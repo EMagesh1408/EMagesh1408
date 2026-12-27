@@ -5,7 +5,9 @@
 </p>
 
 <p align="center">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="380" alt="coding gif" />
+  <img src="https://img.shields.io/badge/Aspiring_Full_Stack_Developer-7A00FF?style=for-the-badge" alt="Aspiring Full Stack Developer" />
+  <img src="https://img.shields.io/badge/B.Sc_CS_Student-FF00CC?style=for-the-badge" alt="B.Sc CS Student" />
+  <img src="https://img.shields.io/badge/Chennai,_Tamil_Nadu,_India-2E9EF7?style=for-the-badge" alt="Chennai, Tamil Nadu, India" />
 </p>
 
 <p align="center">
@@ -26,67 +28,55 @@
   </a>
 </p>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=EMagesh1408&label=Profile+Views&color=blueviolet&style=flat" alt="Profile Views" />
+</p>
+
+<p align="center">
+  <a href="#hi-im-magesh-kumar-e">👋 About</a> •
+  <a href="#technical-skills">🛠️ Skills</a> •
+  <a href="#my-projects">🚀 Projects</a> •
+  <a href="#currently-learning">📚 Learning</a> •
+  <a href="#github-statistics">📈 Stats</a> •
+  <a href="#contribution-snake">🐍 Snake</a> •
+  <a href="#connect-with-me">🌐 Connect</a>
+</p>
+
 ---
 
 ### 👋 Hi, I'm Magesh Kumar E
 
-🚀 **Aspiring Full Stack Developer | B.Sc Computer Science Student**
-
-I'm a Computer Science student at **Guru Nanak College, Chennai**, passionate about building practical web applications and solving real-world problems through technology.
-
-I enjoy developing full-stack applications, exploring new technologies, and continuously improving my programming and problem-solving skills.
-
-- 🎓 B.Sc Computer Science Student
-- 💻 Aspiring Full Stack Developer
-- 🌱 Currently learning Python and Full Stack Development
-- 🔭 Building real-world web applications
-- 🎯 Goal: Become a skilled Full Stack Developer
-- 📍 Chennai, Tamil Nadu, India
-- 📫 Reach me at **mageshelango1408@gmail.com**
+<table>
+  <tr>
+    <td width="60%" vertical-align="top">
+      🚀 <b>Aspiring Full Stack Developer | B.Sc Computer Science Student</b><br><br>
+      I'm a Computer Science student at <b>Guru Nanak College, Chennai</b>, passionate about building practical web applications and solving real-world problems through technology.<br><br>
+      I enjoy developing full-stack applications, exploring new technologies, and continuously improving my programming and problem-solving skills.<br><br>
+      🎓 B.Sc Computer Science Student<br>
+      💻 Aspiring Full Stack Developer<br>
+      🌱 Currently learning Python and Full Stack Development<br>
+      🔭 Building real-world web applications<br>
+      🎯 Goal: Become a skilled Full Stack Developer<br>
+      📍 Chennai, Tamil Nadu, India<br>
+      📫 Reach me at <b>mageshelango1408@gmail.com</b>
+    </td>
+    <td width="40%" align="center">
+      <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="300" alt="Coding animation" />
+    </td>
+  </tr>
+</table>
 
 ---
 
 ### 🛠️ Technical Skills
 
-**Frontend Development**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,vite" alt="Frontend skills" />
-</p>
-
-- HTML5 · CSS3 · JavaScript · React.js · Vite
-
-**Backend Development**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Backend skills" />
-</p>
-
-- Node.js · Express.js · REST APIs
-
-**Database**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb,supabase" alt="Database skills" />
-</p>
-
-- MongoDB · Supabase
-
-**Programming Languages**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,js" alt="Programming languages" />
-</p>
-
-- Python (Learning) · JavaScript
-
-**Tools & Platforms**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,render" alt="Tools and platforms" />
-</p>
-
-- Git & GitHub · VS Code · Postman · Vercel · Render
+| Area | Technologies | Stack |
+| :--- | :---: | :--- |
+| 💻 **Frontend Development** | <img src="https://skillicons.dev/icons?i=html,css,js,react,vite" alt="Frontend skills: HTML, CSS, JavaScript, React, Vite" /> | HTML5 · CSS3 · JavaScript · React.js · Vite |
+| ⚙️ **Backend Development** | <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Backend skills: Node.js, Express" /> | Node.js · Express.js · REST APIs |
+| 🗄️ **Database** | <img src="https://skillicons.dev/icons?i=mongodb,supabase" alt="Database skills: MongoDB, Supabase" /> | MongoDB · Supabase |
+| 🧑‍💻 **Programming Languages** | <img src="https://skillicons.dev/icons?i=python,js" alt="Programming languages: Python, JavaScript" /> | Python (Learning) · JavaScript |
+| 🔧 **Tools & Platforms** | <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,render" alt="Tools and platforms: Git, GitHub, VS Code, Postman, Vercel, Render" /> | Git & GitHub · VS Code · Postman · Vercel · Render |
 
 ---
 
@@ -105,7 +95,15 @@ A college-level web application developed to simplify NPTEL course tracking and 
 - Certificate upload and management
 - Authentication and role-based access
 
-**Technologies:** React.js, Vite, Node.js, Express.js, Supabase
+**Technologies:**
+
+<p>
+  <img src="https://img.shields.io/badge/React-FF00CC?style=for-the-badge&logo=react&logoColor=white" alt="React" />
+  <img src="https://img.shields.io/badge/Vite-7A00FF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/Node.js-FF00CC?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express.js-7A00FF?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
+  <img src="https://img.shields.io/badge/Supabase-FF00CC?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
+</p>
 
 [![View Project](https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EMagesh1408/Gnc-nptel-tracking-system)
 [![Live Demo](https://img.shields.io/badge/Live_Demo-FF00CC?style=for-the-badge&logo=vercel&logoColor=white)](https://gnc-nptel-tracking-system.vercel.app/)
@@ -123,7 +121,14 @@ An employee management web application developed based on a real-world requireme
 - Database integration
 - Responsive user interface
 
-**Technologies:** React.js, Node.js, Express.js, MongoDB
+**Technologies:**
+
+<p>
+  <img src="https://img.shields.io/badge/React-FF00CC?style=for-the-badge&logo=react&logoColor=white" alt="React" />
+  <img src="https://img.shields.io/badge/Node.js-7A00FF?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express.js-FF00CC?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
+  <img src="https://img.shields.io/badge/MongoDB-7A00FF?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+</p>
 
 [![View Project](https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EMagesh1408/Workforce360)
 [![Live Demo](https://img.shields.io/badge/Live_Demo-FF00CC?style=for-the-badge&logo=vercel&logoColor=white)](https://workforce360-beta.vercel.app/)
@@ -140,7 +145,14 @@ A gym management application designed to help gym members and administrators man
 - Weekly workout completion tracking
 - Admin and member management features
 
-**Technologies:** MERN Stack
+**Technologies:**
+
+<p>
+  <img src="https://img.shields.io/badge/MongoDB-FF00CC?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Express.js-7A00FF?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
+  <img src="https://img.shields.io/badge/React-FF00CC?style=for-the-badge&logo=react&logoColor=white" alt="React" />
+  <img src="https://img.shields.io/badge/Node.js-7A00FF?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+</p>
 
 [![View Project](https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EMagesh1408/BodyLife-Fitness-Center)
 [![Live Demo](https://img.shields.io/badge/Live_Demo-FF00CC?style=for-the-badge&logo=vercel&logoColor=white)](https://body-life-gym-website.vercel.app/)
@@ -149,11 +161,13 @@ A gym management application designed to help gym members and administrators man
 
 ### 📚 Currently Learning
 
-- 🐍 Python Programming
-- 🧮 Data Structures and Algorithms
-- 🌐 Full Stack Web Development
-- 🧩 Problem Solving
-- 🏗️ Software Development Fundamentals
+| Topic | Focus |
+| :--- | :--- |
+| 🐍 **Python Programming** | Language fundamentals and practical scripting |
+| 🧮 **Data Structures and Algorithms** | Core CS concepts and problem-solving patterns |
+| 🌐 **Full Stack Web Development** | End-to-end web application development |
+| 🧩 **Problem Solving** | Logical thinking and coding practice |
+| 🏗️ **Software Development Fundamentals** | How real software is designed and built |
 
 ---
 
@@ -168,14 +182,44 @@ A gym management application designed to help gym members and administrators man
   <img src="https://streak-stats.demolab.com?user=EMagesh1408&theme=tokyonight" alt="GitHub Streak" />
 </p>
 
+<details>
+<summary>📊 <b>More GitHub analytics</b> (click to expand)</summary>
+<br />
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=EMagesh1408&theme=tokyonight" alt="GitHub Profile Details" />
+</p>
+<p align="center">
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=EMagesh1408&theme=tokyonight" alt="Productive Time" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=EMagesh1408&theme=tokyonight" alt="Most Commit Language" />
+</p>
+
+<p align="center">
+  <img src="https://readme-jokes.vercel.app/api?theme=tokyonight" alt="Random developer joke" />
+</p>
+</details>
+
+---
+
+### 🐍 Contribution Snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EMagesh1408/EMagesh1408/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/EMagesh1408/EMagesh1408/output/github-contribution-grid-snake.svg" />
+    <img alt="Snake animation eating my GitHub contribution graph" src="https://raw.githubusercontent.com/EMagesh1408/EMagesh1408/output/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
+
 ---
 
 ### 🌐 Connect With Me
 
-- 🐙 GitHub: [github.com/EMagesh1408](https://github.com/EMagesh1408)
-- 💼 LinkedIn: [linkedin.com/in/magesh-kumar-e-b53377380](https://www.linkedin.com/in/magesh-kumar-e-b53377380)
-- 📸 Instagram: [@actor_magesh1408](https://www.instagram.com/actor_magesh1408)
-- 📧 Email: [mageshelango1408@gmail.com](mailto:mageshelango1408@gmail.com)
+| Platform | Profile |
+| :--- | :--- |
+| 🐙 **GitHub** | [github.com/EMagesh1408](https://github.com/EMagesh1408) |
+| 💼 **LinkedIn** | [linkedin.com/in/magesh-kumar-e-b53377380](https://www.linkedin.com/in/magesh-kumar-e-b53377380) |
+| 📸 **Instagram** | [@actor_magesh1408](https://www.instagram.com/actor_magesh1408) |
+| 📧 **Email** | [mageshelango1408@gmail.com](mailto:mageshelango1408@gmail.com) |
 
 ---
 
@@ -185,10 +229,6 @@ To become a skilled Full Stack Developer, build impactful software applications,
 
 > **"Learn. Build. Improve. Repeat."** 🚀
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=EMagesh1408&label=Profile+Views&color=blueviolet&style=flat" alt="Profile Views" />
-</p>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=2E9EF7&height=100&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF00CC,50:7A00FF,100:00D4FF&height=100&section=footer" />
 
 <h3 align="center">Thanks for visiting my profile! ⭐ Feel free to connect with me.</h3>
